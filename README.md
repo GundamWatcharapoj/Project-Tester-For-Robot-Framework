@@ -18,4 +18,4 @@ and Non-Functional Requirements (NFR) are maintained in Google Drive.
 
 ## Related Project
 
-- Go to Web Application → [Project-Tester-For-Web](https://github.com/GundamWatcharapoj/Project-Tester-For-Web)
+
