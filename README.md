@@ -16,6 +16,5 @@ and Non-Functional Requirements (NFR) are maintained in Google Drive.
 
 - Excel file , Doc file for Test Case, FR & NFR → [All File About The Project = Google Drive](https://drive.google.com/drive/folders/1DrRMYT1gOCrNjWhjBYnPpaGCKB_yiNNU)
 
-## Related Project
 
 
